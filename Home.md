@@ -76,7 +76,7 @@ using (var stream = new FileInfo(@"/path/to/some/osmfile.routing").Open(
    routerDb.Serialize(stream);
 }
 ```
-This process is also built into OsmSharp's data processing tool. Just give it a raw OSM-data file and out comes a serialized router db:
+This process is also built into Itinero's data processing tool. Just give it a raw OSM-data file and out comes a serialized router db:
 
 #### Load the network
 
