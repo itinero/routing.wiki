@@ -11,7 +11,8 @@ Once you have that create a [[Router]] and call _Calculate_ using an array of lo
 A codesample:
 
 ```csharp
-// Loading a routerDb straight from an OSM file, you can also load a routerDb from disk, see routerDb docs.
+// Loading a routerDb straight from an OSM file, 
+// you can also load a routerDb from disk, see routerDb docs.
 var routerDb = new RouterDb();
 using (var stream = new FileInfo(@"/path/to/some/osmfile.osm.pbf").OpenRead())
 {
@@ -37,12 +38,13 @@ var weights = router.CalculateWeight(Vehicle.Car.Fastest(),
 When calculating large matrices you'll notice that sometimes, due to errors in either the locations provided or the routing network itself, some of the locations cannot be found or routes cannot be calculated. Thus in any real life application we would need a more advanced approach that can handle these error gracefully. You can write all of this code yourself but we have created a convenient _[WeightMatrixAlgorithm](https://github.com/itinero/routing/blob/develop/Itinero/Algorithms/WeightMatrixAlgorithm.cs)_ helper class you can use:
 
 ```csharp
+// Loading a routerDb straight from an OSM file, 
+// you can also load a routerDb from disk, see routerDb docs.
 var routerDb = new RouterDb();
 using (var stream = new FileInfo(@"/path/to/some/osmfile.osm.pbf").OpenRead())
 {
    routerDb.LoadOsmData(stream, Vehicle.Car);
 }
-
 routerDb.AddContracted(Vehicle.Car.Fastest());
 
 var router = new Router(routerDb);
