@@ -11,12 +11,12 @@ Once you have that create a [[Router]] and call _Calculate_ using an array of lo
 A codesample:
 
 ```csharp
+// Loading a routerDb straight from an OSM file, you can also load a routerDb from disk, see routerDb docs.
 var routerDb = new RouterDb();
 using (var stream = new FileInfo(@"/path/to/some/osmfile.osm.pbf").OpenRead())
 {
    routerDb.LoadOsmData(stream, Vehicle.Car);
 }
-
 routerDb.AddContracted(Vehicle.Car.Fastest());
 
 var router = new Router(routerDb);
