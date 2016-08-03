@@ -13,6 +13,14 @@ Several algorithms are implemented for different scenarios: Dijkstra, A*, and Co
 Itinero is available as a Nuget package:
 
     PM> Install-Package Itinero -IncludePrerelease
+
+If you are loading raw OSM-data also include:
+
+    PM> Install-Package Itinero.IO.Osm -IncludePrerelease
+
+And if you want to work with NTS:
+
+    PM> Install-Package Itinero.Geo -IncludePrerelease
 	
 ## Example
 
