@@ -3,6 +3,7 @@
 - Calculating routes from A->B.
 - Calculating distance/time matrices between a set of locations.
 - Processing OSM-data into a routable network.
+- Processing data from shapefiles into a routable network.
 - Generating turn-by-turn instructions.
 - Memory-mapped data storage for routing on mobile devices and lower-resource environments.
 
