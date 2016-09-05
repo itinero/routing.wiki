@@ -1,11 +1,10 @@
-By default Itinero works with OSM data but it's perfectly capable of handling other data. Think closed alternatives like TomTom MultiNet or HERE but there are also several open datasets out there most of the managed by local governments. Most of these datasets are available as shapefile and can be loaded using Itinero.IO.Shape.
+By default Itinero works with OSM data but it's perfectly capable of handling other data. Think closed alternatives like TomTom MultiNet or HERE but there are also several open datasets out there most of them managed by local governments. Most of these datasets are available as shapefile and can be loaded using Itinero.IO.Shape.
 
 ## RouterDb from Shapefile
 
 This is an example of loading data from a shapefile into a router db. We are using an open dataset from the Dutch government called 'NWB', the 'national road registry'. We can't include samples for MultiNet or HERE because we're not sure we are allowed to do this.
 
-The most important part is creating a vehicle definition that describes the attributes in the shapefile in such a way that Itinero knows what column in the shapefile represents what kind of data. An example vehicle profile:
-
+First of all make sure to convert your shapefile to use WGS84. After that, the most important part is creating a vehicle definition that describes the attributes in the shapefile in such a way that Itinero knows how to handle the data. An example vehicle profile:
 
 ```
     /// <summary>
@@ -109,4 +108,19 @@ The most important part is creating a vehicle definition that describes the attr
             return null;
         }
     }
+```
+
+You will need to create the same kind of profile for your own dataset, telling Itinero what to do and how to load the data.
+
+Once this is done you can use the profile to create routerdb as follows:
+
+```
+// create a new router db and load the shapefile.
+var vehicle = new Car(); // load data for the car profile.
+var routerDb = new RouterDb(EdgeDataSerializer.MAX_DISTANCE);
+routerDb.LoadFromShape("/path/to/shape/", "wegvakken.shp", 
+  "JTE_ID_BEG",  "JTE_ID_END", vehicle);
+
+// write the router db to disk for later use.
+routerDb.Serialize("nwb.routerdb");
 ```
