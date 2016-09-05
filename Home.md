@@ -18,6 +18,10 @@ If you are loading raw OSM-data also include:
 
     PM> Install-Package Itinero.IO.Osm -IncludePrerelease
 
+If you are loading data from shapefile include:
+
+    PM> Install-Package Itinero.IO.Shape -IncludePrerelease
+
 And if you want to work with NTS:
 
     PM> Install-Package Itinero.Geo -IncludePrerelease
