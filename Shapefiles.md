@@ -4,6 +4,8 @@ By default Itinero works with OSM data but it's perfectly capable of handling ot
 
 This is an example of loading data from a shapefile into a router db. We are using an open dataset from the Dutch government called 'NWB', the 'national road registry'. We can't include samples for MultiNet or HERE because we're not sure we are allowed to do this.
 
+#### Vehicle definition
+
 First of all make sure to convert your shapefile to use WGS84. After that, the most important part is creating a vehicle definition that describes the attributes in the shapefile in such a way that Itinero knows how to handle the data. An example vehicle profile:
 
 ```
@@ -111,6 +113,8 @@ First of all make sure to convert your shapefile to use WGS84. After that, the m
 ```
 
 You will need to create the same kind of profile for your own dataset, telling Itinero what to do and how to load the data.
+
+#### Loading the data
 
 Once this is done you can use the profile to create routerdb as follows:
 
