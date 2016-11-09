@@ -4,7 +4,7 @@ Loading raw data, OSM-data or a routing network from shapefiles, takes a while a
 
 #### Load from raw data
 
-The simplest way of creating a router db is to load raw data into it:
+The simplest way of creating a router db is to load raw data into it, in this case from an OSM-PBF file:
 
 ```csharp
 // using Itinero;
@@ -23,6 +23,8 @@ using (var stream = new FileInfo(@"/path/to/some/osmfile.routerdb").OpenWrite())
     routerDb.Serialize(stream);
 }
 ```
+
+To load a network that's provided in a shapefile, check the [[Shapefiles]] sample.
 
 #### Contraction
 
