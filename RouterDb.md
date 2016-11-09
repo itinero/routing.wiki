@@ -41,7 +41,7 @@ The default way to load a previously serialized router db:
 ```csharp
 var routerDb = RouterDb.Deserialize(stream);
 ```
-Most of the time your network will fit into RAM, for example a router db for the entire planet takes about 1OGB of RAM. When using a mobile device or other low-resource environment you can tell the router db to not load everything just yet and load it on-demand. In this example, no cache means loading will be done only on-demand and no data will be kept in RAM except when using it:
+Most of the time your network will fit into RAM, for example a router db for the entire planet takes about 10GB of RAM. When using a mobile device or other low-resource environment you can tell the router db to not load everything just yet and load it on-demand. In this example, no cache means loading will be done only on-demand and no data will be kept in RAM except when using it:
 
 ```csharp
 var routerDb = RouterDb.Deserialize(stream, RouterDbProfile.NoCache);
