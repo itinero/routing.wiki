@@ -1,5 +1,9 @@
 The router db contains all data related to a routing network meaning it's geometry, topology and meta-data. On top of that it can also contain optimized versions of the network dedicated to specific routing profiles.
 
+Loading raw data, OSM-data or a routing network from shapefiles, takes a while and is very inefficiënt. The router db can be use to prevent the need to reload the entire network from it's raw data. You can also filter the source data leaving only the data relevant for the routing profiles you need.
+
+#### Load from raw data
+
 The simplest way of creating a router db is to load raw data into it:
 
 ```csharp
@@ -8,9 +12,15 @@ The simplest way of creating a router db is to load raw data into it:
 // using Itinero.Osm.Vehicles;
 
 var routerDb = new RouterDb();
+// load the raw osm data.
 using (var stream = new FileInfo(@"/path/to/some/osmfile.osm.pbf").OpenRead())
 {
     routerDb.LoadOsmData(stream, Vehicle.Car);
+}
+// write the routerdb to disk.
+using (var stream = new FileInfo(@"/path/to/some/osmfile.routerdb").OpenWrite())
+{
+    routerDb.Serialize(stream);
 }
 ```
 
