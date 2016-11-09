@@ -59,11 +59,11 @@ This is fine for a small area, city or country but when loading a large area che
 
 ## API
 
-The most important classes are **[[RouterDb]]**, **[[Router]]**, **Profile** and **RouterPoint**:
+The most important concepts are **[[RouterDb]]**, **[[Router]]**, **[[Profiles]]** and **RouterPoint**:
 
 - **[[RouterDb]]**: Manages the data of one routing network. It holds all data in RAM or uses a memory mapping strategy to load data on demand. It holds all the network geometry, meta data and topology.
 - **[[Router]]**: The main facade for all routing functionality available. It will decide the best algorithm to use based on a combination of what's requested and what data is available in the RouterDb.
-- **Profile**: A definition of a vehicle that can traverse the routing network. It must have a unique name and contains all properties/behaviour for for example a _fastest car_ speed profile.
+- **[[Profiles]]**: Definitions of vehicle and their behaviour that can traverse the routing network.
 - **RouterPoint**: A location on the routing network to use as a start or endpoint of a route. It's defined by an edge-id and an offset-value uniquely identifying it's location on the network.
 
 ## Start to build real-world applications
