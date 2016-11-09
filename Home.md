@@ -9,7 +9,7 @@
 
 Several algorithms are implemented for different scenarios: Dijkstra, A*, and Contraction Hierarchies.
 
-## How to setup?
+## How to setup/install?
 
 Itinero is available as a Nuget package:
 
