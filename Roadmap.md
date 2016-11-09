@@ -10,4 +10,5 @@ This is an overview of features that are either in development or on the roadmap
 
 - Elevation profiles: Output height profiles of calculated routes.
 - Elevation-aware routing: Routing that takes into account elevation. Think avoiding steep hills for bicycles.
+- No-go areas or maximum speeds based on areas: https://github.com/itinero/routing/issues/19
 - ...
