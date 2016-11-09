@@ -11,11 +11,11 @@ Several algorithms are implemented for different scenarios: Dijkstra, A*, and Co
 
 ## How to setup/install?
 
-#### Quickly setup a routing server
+### Quickly setup a routing server
 
 Check the [routing-api](https://github.com/itinero/routing-api) project.
 
-#### Install Itinero in a .NET project
+### Install Itinero in a .NET project
 
 Itinero is available as a Nuget package:
 
