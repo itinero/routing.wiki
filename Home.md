@@ -49,7 +49,7 @@ var route = router.Calculate(Vehicle.Car.Fastest(),
 var geoJson = route.ToGeoJson();
 ```
 
-This is fine for a small area, city or country but when loading a large area check the [[RouterDb]] instructions.
+This is fine for a small area, city or country but when loading a large area check the [start building real-world application](https://github.com/itinero/routing/wiki#processing-data-into-a-network) instructions.
 
 ## API
 
