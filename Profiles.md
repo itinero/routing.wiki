@@ -81,7 +81,7 @@ To summarize there are three options when using a _factor_and_speed_ function:
 - With metric _time_: Itinero will use the function to get the speed and set factor to 1/speed.
 - With metric _custom_: Itinero will use the function to get the speed and the factor.
 
-## Examples
+## Default profiles
 
 There are some vehicle definitions including in Itinero by default assuming OSM data is used:
 
