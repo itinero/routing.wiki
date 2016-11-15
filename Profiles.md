@@ -8,7 +8,7 @@ To configure routing in Itinero there are three main concepts, Vehicles, Profile
 
 ## Lua
 
-A vehicle can be defined by a lua script. This vehicle definition get embedded in a routerdb when created. 
+A vehicle can be defined by a lua script. This vehicle definition gets embedded in a routerdb when created. 
 
 ```lua
 name = "car"
