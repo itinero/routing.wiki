@@ -64,3 +64,13 @@ The main _factor_and_speed_ is function is the most important active part of the
 - _profiles_: Defines the profiles for this vehicle, by default at minimum _fastest_ (with no name) and _shortest_ have to be defined.
 - _factor_and_speed_: The core of the vehicle definition, converts edge attributes into a factor and speed.
 
+#### Profiles
+
+A profile describes **the behaviour of a vehicle** and is defined by a _metric_, a function to calculate speed/factor and a name:
+
+- _metric_: This can be _time_, _distance_ or completely _custom_.
+- _function_name_: The name of the function to calculate factor and/or speed.
+- _name_: The name of the profile (an empty string automatically means 'fastest', the default).
+
+#### Factor and speed function
+
