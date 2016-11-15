@@ -83,7 +83,9 @@ To summarize there are three options when using a _factor_and_speed_ function:
 
 ## Examples
 
+There are some vehicle definitions including in Itinero by default assuming OSM data is used:
+
 - The [car](https://github.com/itinero/routing/blob/develop/src/Itinero/Osm/Vehicles/car.lua) vehicle: Defines a default _factor_and_speed_ function but also a custom function to define a car profile called **classifications** to prefer higher classified roads even more than the regular profile.  
-The [bicycle](https://github.com/itinero/routing/blob/develop/src/Itinero/Osm/Vehicles/bicycle.lua) vehicle: Also definas a default _factor_and_speed_ function but in addition it defines two more:
+- The [bicycle](https://github.com/itinero/routing/blob/develop/src/Itinero/Osm/Vehicles/bicycle.lua) vehicle: Also definas a default _factor_and_speed_ function but in addition it defines two more:
   - **balanced**: Aggressively chooses bicycle-only parts of the network.
   - **networks**: Aggressifely chooses bicycle routing networks.
