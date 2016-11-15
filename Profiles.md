@@ -73,3 +73,4 @@ A profile describes **the behaviour of a vehicle** and is defined by a _metric_,
 
 #### Factor and speed function
 
+A factor and speed function converts a set of attributes into a speed and/or factor. Usually the default _factor_and_speed_ will define a speed for possible each set of profile attributes. Based on this Itinero can define a _fastest_ and a _shortest_ profile with metrics being _time_ and _distance_ respectively. A _custom_ profile uses a _factor_ to define weights of edges. For shortest this factor is constant, usually equal to 1.
