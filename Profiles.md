@@ -55,3 +55,12 @@ function factor_and_speed (attributes, result)
 	end
 end
 ```
+
+The main _factor_and_speed_ is function is the most important active part of the vehicle definition but these variables/functions need to be defined in any vehicle definition:
+
+- _name_: The name of the vehicle, should be unique for all loaded profiles.
+- _profile_whitelist_: A list of all attributes that will be added to an edge as part of the profile.
+- _meta_whitelist_: A list of all attributes will be added to an edge as meta data.
+- _profiles_: Defines the profiles for this vehicle, by default at minimum _fastest_ (with no name) and _shortest_ have to be defined.
+- _factor_and_speed_: The core of the vehicle definition, converts edge attributes into a factor and speed.
+
