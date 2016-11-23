@@ -7,8 +7,8 @@ This is an overview of features that are either in development or on the roadmap
 
 ## Version 2.0 and beyond
 
-- Constrained routing: Routing with constraints like weight limits or vehicle size (width and height).
-- Destination-only access: Handle access constraints where there is destination only access, also when using contracted graphs.
+- [ONGOING](https://github.com/itinero/routing/tree/features/constraints): Constrained routing: Routing with constraints like weight limits or vehicle size (width and height).
+- [PLANNED] Destination-only access: Handle access constraints where there is destination only access, also when using contracted graphs.
 - Elevation profiles: Output height profiles of calculated routes.
 - Elevation-aware routing: Routing that takes into account elevation. Think avoiding steep hills for bicycles.
 - No-go areas or maximum speeds based on areas: https://github.com/itinero/routing/issues/19
