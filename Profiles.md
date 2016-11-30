@@ -89,3 +89,33 @@ There are some [vehicle definitions](https://github.com/itinero/routing/blob/dev
 - The [bicycle](https://github.com/itinero/routing/blob/develop/src/Itinero/Osm/Vehicles/bicycle.lua) vehicle: Also definas a default _factor_and_speed_ function but in addition it defines two more:
   - **balanced**: Aggressively chooses bicycle-only parts of the network.
   - **networks**: Aggressifely chooses bicycle routing networks.
+
+## Build a routerdb with embedded vehicles
+
+By default all vehicles that are used to build a routerdb are embedded into it. When you have your own custom lua profile you can build a routerdb as follows:
+
+```csharp
+var vehicle = DynamicVehicle.LoadFromStream(File.OpenRead("path/to/custom.lua"));
+var routerDb = new RouterDb();
+// load the raw osm data.
+using (var stream = new FileInfo(@"/path/to/some/osmfile.osm.pbf").OpenRead())
+{
+    routerDb.LoadOsmData(stream, vehicle);
+}
+// write the routerdb to disk.
+using (var stream = new FileInfo(@"/path/to/some/osmfile.routerdb").OpenWrite())
+{
+    routerDb.Serialize(stream);
+}
+```
+
+Now the vehicles are embedded in the routerdb, you can get them by their name, in this case assumed to be _custom_:
+
+```csharp
+var routerDb = RouterDb.Deserialize(File.OpenRead(@"/path/to/some/osmfile.routerdb"));
+var vehicle = routerDb.GetSupportedVehicle("custom");
+var router = new Router(routerDb);
+
+var route = router.Calculate(vehicle.Fastest(), ...);
+```
+
