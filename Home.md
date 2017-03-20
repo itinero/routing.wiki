@@ -19,19 +19,19 @@ Check the [routing-api](https://github.com/itinero/routing-api) project.
 
 Itinero is available as a Nuget package:
 
-    PM> Install-Package Itinero -IncludePrerelease
+    PM> Install-Package Itinero
 
 If you are loading raw OSM-data also include:
 
-    PM> Install-Package Itinero.IO.Osm -IncludePrerelease
+    PM> Install-Package Itinero.IO.Osm
 
 If you are loading data from shapefile include:
 
-    PM> Install-Package Itinero.IO.Shape -IncludePrerelease
+    PM> Install-Package Itinero.IO.Shape
 
 And if you want to work with NTS:
 
-    PM> Install-Package Itinero.Geo -IncludePrerelease
+    PM> Install-Package Itinero.Geo
 	
 ## Example
 
