@@ -1,9 +1,10 @@
 This is an overview of features that are either in development or on the roadmap:
 
-## Version 1.0
+## Version 1.X
 
-**- DONE: Configurable profiles: Profiles configurable without rebuilding Itinero or writing your own C# code. Profiles should be embedded in a routerdb.**  
-**- DONE: Turn-by-turn instructions: Better default turn-by-turn instructions independent of OSM or shapefile source data.**
+This contains some ideas on some non-breaking extensions on top of v1.0.
+
+- Meta-data on vertices: More details [here](https://github.com/itinero/routing/wiki/Development-Plan:--Meta-data-on-vertices).
 
 ## Version 2.0 and beyond
 
