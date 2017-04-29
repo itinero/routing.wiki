@@ -20,3 +20,10 @@ This contains some ideas on some non-breaking extensions on top of v1.0.
 - Map matching.
 - Reevaluate lua for instruction generation of fix performance issues.
 - ...
+
+
+## General ideas
+
+- Add extension method to turn a routerpoint to a routerpoint.
+- Add extension method to calculate an edge-based route with forced directions:
+  - `TryCalculate(directedsourceid, directedtargetid)` returning `Result<Route>`
