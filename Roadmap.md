@@ -5,6 +5,8 @@ This is an overview of features that are either in development or on the roadmap
 This contains some ideas on some non-breaking extensions on top of v1.0.
 
 - Meta-data on vertices: More details [here](https://github.com/itinero/routing/wiki/Development-Plan:--Meta-data-on-vertices).
+- Add a weight matrix calculation algorithm that calculates edge->edge weights excluding the source-target edge weights.
+  - Check to see if the current edge-based matrix algorithm can be replaced by this more general case.
 
 ## Version 2.0 and beyond
 
