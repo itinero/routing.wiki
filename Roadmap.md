@@ -26,6 +26,18 @@ This contains some ideas on some non-breaking extensions on top of v1.0.
 
 ## General ideas
 
-- Add extension method to turn a routerpoint to a routerpoint.
-- Add extension method to calculate an edge-based route with forced directions:
-  - `TryCalculate(directedsourceid, directedtargetid)` returning `Result<Route>`
+A collection of general ideas that may or may not end up on the final roadmap.
+
+#### Add extension method to turn a routerpoint to a routerpoint
+
+Just return geojson with all details included:
+
+- Edge with start and end vertex.
+- The location on the network.
+- The original location.
+
+#### Add extension method to calculate an edge-based route with forced directions:
+
+Do something like `Result<Route> TryCalculate(source, target, sourceForward, targetForward)`. The resulting route must leave and arrive in the same direction as the given flags.
+
+There already is a method to do this with edges: `Result<EdgePath<T>> TryCalculateRaw<T>(IProfileInstance profileInstance, WeightHandler<T> weightHandler, long sourceDirectedEdge, long targetDirectedEdge, ...)`. This still should have it's use but it's definition needs to be refined for the case where it's input for source and target is the same edge. The actual route in that case depends on the original routerpoints but we need to make a choice here. The best option would be to return a route that leaves the edge and arrives again at the other end. The above method could then be built on top of this one.
