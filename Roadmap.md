@@ -21,7 +21,7 @@ This contains some ideas on some non-breaking extensions on top of v1.0.
 - Alternative routes.
 - Map matching.
 - Reevaluate lua for instruction generation of fix performance issues.
-- ...
+- Remove nullable booleans to describe directional information.
 
 
 ## General ideas
