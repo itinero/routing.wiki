@@ -1,12 +1,16 @@
 This is an overview of features that are either in development or on the roadmap:
 
-## Version 1.X
+## Version 1.1
 
 This contains some ideas on some non-breaking extensions on top of v1.0.
 
-- Meta-data on vertices: More details [here](https://github.com/itinero/routing/wiki/Development-Plan:--Meta-data-on-vertices).
 - Add a weight matrix calculation algorithm that calculates edge->edge weights excluding the source-target edge weights.
   - Check to see if the current edge-based matrix algorithm can be replaced by this more general case.
+- And several other issues and ideas: [Milestone for 1.1](https://github.com/itinero/routing/milestone/3)
+
+## Version 1.2
+
+- Meta-data on vertices: More details [here](https://github.com/itinero/routing/wiki/Development-Plan:--Meta-data-on-vertices).
 
 ## Version 2.0 and beyond
 - Move to netstandard2.0 *only*.
