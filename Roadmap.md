@@ -9,7 +9,8 @@ This contains some ideas on some non-breaking extensions on top of v1.0.
   - Check to see if the current edge-based matrix algorithm can be replaced by this more general case.
 
 ## Version 2.0 and beyond
-
+- Move to netstandard2.0 *only*.
+- Move to .NET core for the functional test project: development should be possible on any platform.
 - [PLANNED](https://github.com/itinero/routing/tree/features/constraints): Constrained routing: Routing with constraints like weight limits or vehicle size (width and height).
 - [PLANNED] Destination-only access: Handle access constraints where there is destination only access, also when using contracted graphs.
 
