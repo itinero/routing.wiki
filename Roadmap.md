@@ -4,9 +4,9 @@ This is an overview of features that are either in development or on the roadmap
 
 This contains some ideas on some non-breaking extensions on top of v1.0.
 
-- Add a weight matrix calculation algorithm that calculates edge->edge weights excluding the source-target edge weights.
-  - Check to see if the current edge-based matrix algorithm can be replaced by this more general case.
-- And several other issues and ideas: [Milestone for 1.1](https://github.com/itinero/routing/milestone/3)
+- Add a weight matrix calculation algorithm that calculates edge->edge weights excluding the source-target edge weights. *DONE*
+  - Check to see if the current edge-based matrix algorithm can be replaced by this more general case. *DONE*
+- And several other issues and ideas: [Milestone for 1.1](https://github.com/itinero/routing/milestone/3) *DONE*
 
 ## Version 1.2
 
