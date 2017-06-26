@@ -21,9 +21,11 @@ This contains some ideas on some non-breaking extensions on top of v1.0.
 - Move to .NET core for the functional test project: development should be possible on any platform.
 - [PLANNED](https://github.com/itinero/routing/tree/features/constraints): Constrained routing: Routing with constraints like weight limits or vehicle size (width and height).
 - [PLANNED] Destination-only access: Handle access constraints where there is destination only access, also when using contracted graphs.
-
-
-- Support for dynamic weights per edge, for example to handle floating car data.
+- Better CH: https://github.com/itinero/routing/issues/92
+- Reevaluate Lua profiles: https://github.com/itinero/routing/issues/102
+- Figure out a way to better detect islands and route under all conditions: https://github.com/itinero/routing/issues/104
+- Support for dynamic weights per edge, for example to handle floating car data: https://github.com/itinero/routing/issues/103
+- Look at the filesize of the routerDb's: https://github.com/itinero/routing/issues/105
 - Elevation profiles: Output height profiles of calculated routes.
 - Elevation-aware routing: Routing that takes into account elevation. Think avoiding steep hills for bicycles.
 - No-go areas or maximum speeds based on areas: https://github.com/itinero/routing/issues/19
