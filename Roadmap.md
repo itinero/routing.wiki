@@ -2,6 +2,8 @@ This is an overview of features that are either in development or on the roadmap
 
 ## Version 1.1
 
+*This version has been released: https://github.com/itinero/routing/blob/master/docs/releasenotes/itinero-1.1.0.md*
+
 This contains some ideas on some non-breaking extensions on top of v1.0.
 
 - Add a weight matrix calculation algorithm that calculates edge->edge weights excluding the source-target edge weights. *DONE*
