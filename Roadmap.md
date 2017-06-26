@@ -13,6 +13,8 @@ This contains some ideas on some non-breaking extensions on top of v1.0.
 ## Version 1.2
 
 - Meta-data on vertices: More details [here](https://github.com/itinero/routing/wiki/Development-Plan:--Meta-data-on-vertices).
+- A way to extract parts of the network and save them as a new routerDb.
+- Use the meta-data on vertices to paste networks back together by keeping node id's.
 
 ## Version 2.0 and beyond
 - Move to netstandard2.0 *only*.
