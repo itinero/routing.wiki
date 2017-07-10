@@ -38,6 +38,7 @@ This contains some ideas on some non-breaking extensions on top of v1.0.
 - cleanup old way of handling restrictions.
 - cleanup using bool? for directions and replace by Dir structure.
 - cleanup old way of doing edge-based routing.
+- Consider implementing support for multi-level route relations: https://github.com/itinero/routing/wiki/Development-plan:-Handle-multi-level-route-relations.#process-relations-in-multiple-passes
 
 ## General ideas
 
