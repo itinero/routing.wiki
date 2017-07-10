@@ -30,6 +30,7 @@ The main todo's are:
 
 - Detect the 1st level relations in pass 1.
 - Process the 2nd level and 1st level relations in pass 2.
+  - Don't overwrite tag values by using the OSM comma-seperation scheme.
 
 ## Status
 
