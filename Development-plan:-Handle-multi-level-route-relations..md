@@ -22,5 +22,15 @@ This is the simplest approach but this scales very badly and probably won't be u
 
 This will only support 2-level hierarchy but won't required any breaking changes to the existing preprocessing code. All code can be written inside of an ITwoPassProcessor object.
 
+## Plan
+
+For now use the _process relations in 2 passes_ option and add the first option to the [roadmap for Itinero v2.0](https://github.com/itinero/routing/wiki/Roadmap#version-20-and-beyond).
+
+The main todo's are:
+
+- Detect the 1st level relations in pass 1.
+- Process the 2nd level and 1st level relations in pass 2.
+
 ## Status
 
+Planned.
