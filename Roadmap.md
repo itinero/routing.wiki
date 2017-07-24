@@ -17,6 +17,7 @@ This contains some ideas on some non-breaking extensions on top of v1.0.
 - Use the meta-data on vertices to paste networks back together by keeping node id's.
 
 ## Version 2.0 and beyond
+- Add extension method to directly load data from overpass by polygon.
 - Move to netstandard2.0 *only*.
 - Move to .NET core for the functional test project: development should be possible on any platform.
 - [PLANNED](https://github.com/itinero/routing/tree/features/constraints): Constrained routing: Routing with constraints like weight limits or vehicle size (width and height).
