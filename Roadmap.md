@@ -14,6 +14,11 @@ This contains some ideas on some non-breaking extensions on top of v1.0.
 
 *This version has been released: https://github.com/itinero/routing/blob/master/docs/releasenotes/itinero-1.2.0.md*
 
+- Fixed maxspeed normalization issue.
+- Implemented support for nested relations by allowing multiple passes over relations if requested.
+- Implemented support for nested cycle route relations in the default bicycle profile.
+- Fixed directed weight matrix issue related to resolved points on oneway segments.
+
 ## Version 1.3
 
 - Meta-data on vertices: More details [here](https://github.com/itinero/routing/wiki/Development-Plan:--Meta-data-on-vertices).
