@@ -15,4 +15,4 @@ So in short we need to add a sparse map between vertex-id's and another attribut
 
 ## Status
 
-The idea stage, development has not started yet but chances are it will start soon. Some other ideas depend on this feature.
+**DONE**: Implemented but unreleased.
