@@ -8,7 +8,7 @@ This is an example of loading data from a shapefile into a router db. We are usi
 
 First of all make sure to convert your shapefile to use WGS84. After that, the most important part is creating a vehicle definition that describes the attributes in the shapefile in such a way that Itinero knows how to handle the data. An example vehicle profile:
 
-```
+```csharp
     /// <summary>
     /// A vehicle profile for NWB-based shapefiles.
     /// </summary>
@@ -118,7 +118,7 @@ You will need to create the same kind of profile for your own dataset, telling I
 
 Once this is done you can use the profile to create routerdb as follows:
 
-```
+```csharp
 // create a new router db and load the shapefile.
 var vehicle = new Car(); // load data for the car profile.
 var routerDb = new RouterDb(EdgeDataSerializer.MAX_DISTANCE);
@@ -131,8 +131,13 @@ routerDb.Serialize("nwb.routerdb");
 
 ## RouterDb to Shapefile
 
-If for whatever reason you want to go in the opposite direction there is also an extension method in ```Itinero.IO.Shape``` to write a routerdb as a shapefile:
+If for whatever reason you want to go in the opposite direction there is also an extension method in ```Itinero.IO.Shape``` to write a routerdb as a shapefile. To write a shapefile with support for car, bicycle and pedestrian just do:
 
 ```csharp
+var profiles = new Profile[] {
+  routerDb.GetSupportedProfile("car"),
+  routerDb.GetSupportedProfile("bicycle"),
+  routerDb.GetSupportedProfile("pedestrian")
+};
 routerDb.WriteToShape("shapefile", profiles);
 ```
