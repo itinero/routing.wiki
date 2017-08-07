@@ -35,7 +35,7 @@ var weights = router.CalculateWeight(Vehicle.Car.Fastest(),
 
 ### Error Handling
 
-When calculating large matrices you'll notice that sometimes, due to errors in either the locations provided or the routing network itself, some of the locations cannot be found or routes cannot be calculated. Thus in any real life application we would need a more advanced approach that can handle these error gracefully. You can write all of this code yourself but we have created a convenient _[WeightMatrixAlgorithm](https://github.com/itinero/routing/blob/develop/Itinero/Algorithms/WeightMatrixAlgorithm.cs)_ helper class you can use:
+When calculating large matrices you'll notice that sometimes, due to errors in either the locations provided or the routing network itself, some of the locations cannot be found or routes cannot be calculated. Thus in any real life application we would need a more advanced approach that can handle these error gracefully. You can write all of this code yourself but we have created a convenient _[WeightMatrixAlgorithm](https://github.com/itinero/routing/blob/develop/src/Itinero/Algorithms/Matrices/WeightMatrixAlgorithm.cs)_ helper class you can use:
 
 ```csharp
 // Loading a routerDb straight from an OSM file, 
@@ -54,7 +54,7 @@ var locations = new Coordinate[]
    location2,
    ...
 };
-var matrixCalculator = new Itinero.Algorithms.WeightMatrixAlgorithm(
+var matrixCalculator = new Itinero.Algorithms.Matrices.WeightMatrixAlgorithm(
  router, Vehicle.Car.Fastest(), locations);
 matrixCalculator.Run();
 ```
