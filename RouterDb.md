@@ -46,3 +46,17 @@ Most of the time your network will fit into RAM, for example a router db for the
 ```csharp
 var routerDb = RouterDb.Deserialize(stream, RouterDbProfile.NoCache);
 ```
+
+#### Extracting an area
+
+It's also possible to extract an area from a routerdb, reducing it only to the area you need after it has been built.
+
+```csharp
+var smallerDb = routerDb.ExtractArea(minLatitude, minLongitude, maxLatitude, maxLongitude);
+```
+
+You can also extract an area using any other function selecting relevant vertices:
+
+```csharp
+var smallerDb = routerDb.ExtractArea(v => /*... return true if this vertex looks good ... */);
+```
