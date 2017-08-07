@@ -52,11 +52,13 @@ var routerDb = RouterDb.Deserialize(stream, RouterDbProfile.NoCache);
 It's also possible to extract an area from a routerdb, reducing it only to the area you need after it has been built.
 
 ```csharp
-var smallerDb = routerDb.ExtractArea(minLatitude, minLongitude, maxLatitude, maxLongitude);
+var smallerDb = routerDb.ExtractArea(minLatitude, minLongitude, 
+     maxLatitude, maxLongitude);
 ```
 
 You can also extract an area using any other function selecting relevant vertices:
 
 ```csharp
-var smallerDb = routerDb.ExtractArea(v => /*... return true if this vertex looks good ... */);
+var smallerDb = routerDb.ExtractArea(v => 
+     /*... return true if this vertex looks good ... */);
 ```
