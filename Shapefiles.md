@@ -128,3 +128,11 @@ routerDb.LoadFromShape("/path/to/shape/", "wegvakken.shp",
 // write the router db to disk for later use.
 routerDb.Serialize("nwb.routerdb");
 ```
+
+## RouterDb to Shapefile
+
+If for whatever reason you want to go in the opposite direction there is also an extension method in ```Itinero.IO.Shape``` to write a routerdb as a shapefile:
+
+```csharp
+routerDb.WriteToShape("shapefile", profiles);
+```
