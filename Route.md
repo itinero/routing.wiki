@@ -26,3 +26,14 @@ A collection of **Meta** objects, meta-data about parts of the shape. The segmen
 - ```Attributes```: A collection of key-value attributes, could be streetname, oneway tags, highway category for example but can contain any relevant meta-data.
 - ```AttributesDirection```: True, means forward, false means backward.
 - ```Distance```/```Time```: The distance/time of the segment of the shape this applies to.
+
+### Branches
+
+A collection of branches that represent any road not taken along the route. This is included to be able to calculate routing instructions based on the route object alone.
+
+- ```Shape```: An integer representing the location in the shape array this branch occurs.
+- ```Attributes```: A collection of key-value attributes, could be streetname, oneway tags, highway category for example but can contain any relevant meta-data.
+- ```AttributesDirection```: True, means forward, false means backward.
+
+## Example
+
