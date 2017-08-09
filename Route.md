@@ -45,3 +45,119 @@ A collection of branches that represent any road not taken along the route. This
 
 ## Example
 
+```json
+{
+  "Shape": [
+    [
+      6.208951,
+      49.61287
+    ],
+    [
+      6.208951,
+      49.61287
+    ],
+    [
+      6.208805,
+      49.61286
+    ],
+    [
+      6.208506,
+      49.61284
+    ],
+    [
+      6.208352,
+      49.61286
+    ],
+    [
+      6.208031,
+      49.61293
+    ],
+    [
+      6.207917,
+      49.61294
+    ]
+  ],
+  "ShapeMeta": [
+    {
+      "Shape": 0,
+      "Attributes": {
+        "profile": "car"
+      }
+    },
+    {
+      "Shape": 1,
+      "Attributes": {
+        "name": "Rue Jean Schaus",
+        "highway": "residential",
+        "maxspeed": "30",
+        "profile": "car",
+        "distance": "0.03165637",
+        "time": "0.005065019"
+      }
+    },
+    {
+      "Shape": 6,
+      "Attributes": {
+        "name": "Rue Jean Schaus",
+        "oneway": "yes",
+        "highway": "residential",
+        "maxspeed": "30",
+        "profile": "car",
+        "distance": "76.13165",
+        "time": "12.18106"
+      }
+    }
+  ],
+  "Stops": [
+    {
+      "Shape": 0,
+      "Coordinates": [
+        6.210227,
+        49.61304
+      ],
+      "Attributes": {
+        "distance": "0",
+        "time": "0"
+      }
+    },
+    {
+      "Shape": 6,
+      "Coordinates": [
+        6.207917,
+        49.61294
+      ],
+      "Attributes": {
+        "distance": "76.13165",
+        "time": "12.18106"
+      }
+    }
+  ],
+  "Branches": [
+    {
+      "Shape": 1,
+      "Coordinates": [
+        6.208204,
+        49.6138
+      ],
+      "Attributes": {
+        "name": "Op der Houscht",
+        "highway": "residential",
+        "maxspeed": "30"
+      }
+    },
+    {
+      "Shape": 1,
+      "Coordinates": [
+        6.208677,
+        49.6128
+      ],
+      "Attributes": {
+        "name": "Rue Jean Schaus",
+        "oneway": "yes",
+        "highway": "residential",
+        "maxspeed": "30"
+      }
+    }
+  ]
+}
+```
