@@ -34,6 +34,7 @@ This contains some ideas on some non-breaking extensions on top of v1.0.
 
 ## Version 2.0 and beyond
 
+- Figure out how to improve island detection, also including restrictions.
 - Fix issue with float's not being good enough: https://github.com/itinero/routing/issues/120
 - Move to netstandard2.0 *only*.
 - Move to .NET core for the functional test project: development should be possible on any platform.
