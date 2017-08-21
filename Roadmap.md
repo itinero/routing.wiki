@@ -21,10 +21,16 @@ This contains some ideas on some non-breaking extensions on top of v1.0.
 
 ## Version 1.3
 
+*This version has been released: https://github.com/itinero/routing/blob/master/docs/releasenotes/itinero-1.3.0.md*
+
 - Meta-data on vertices: More details [here](https://github.com/itinero/routing/wiki/Development-Plan:--Meta-data-on-vertices).
 - A way to extract parts of the network and save them as a new routerDb.
+
+## Version 1.3
+
 - Add extension method to directly load data from overpass by polygon.
 - Use the meta-data on vertices to paste networks back together by keeping node id's.
+- Improve the island detection by using boolean arrays.
 
 ## Version 2.0 and beyond
 
