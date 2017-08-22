@@ -34,6 +34,9 @@ This contains some ideas on some non-breaking extensions on top of v1.0.
 
 ## Version 2.0 and beyond
 
+- Logging: use something like LibLog in v2.0:
+  - http://forums.dotnetfoundation.org/t/logging-best-practices/2758
+  - https://github.com/damianh/LibLog
 - Figure out how to improve island detection, also including restrictions.
 - Fix issue with float's not being good enough: https://github.com/itinero/routing/issues/120
 - Move to netstandard2.0 *only*.
