@@ -26,11 +26,12 @@ This contains some ideas on some non-breaking extensions on top of v1.0.
 - Meta-data on vertices: More details [here](https://github.com/itinero/routing/wiki/Development-Plan:--Meta-data-on-vertices).
 - A way to extract parts of the network and save them as a new routerDb.
 
-## Version 1.3
+## Version 1.4
 
-- Add extension method to directly load data from overpass by polygon.
-- Use the meta-data on vertices to paste networks back together by keeping node id's.
-- Improve the island detection by using boolean arrays.
+- [ ] Add extension method to directly load data from overpass by polygon.
+- [ ] Use the meta-data on vertices to paste networks back together by keeping node id's.
+- [x] Improve the island detection by using boolean arrays.
+- [ ] Elevation profiles: Output height profiles of calculated routes.
 
 ## Version 2.0 and beyond
 
@@ -48,7 +49,6 @@ This contains some ideas on some non-breaking extensions on top of v1.0.
 - Figure out a way to better detect islands and route under all conditions: https://github.com/itinero/routing/issues/104
 - Support for dynamic weights per edge, for example to handle floating car data: https://github.com/itinero/routing/issues/103
 - Look at the filesize of the routerDb's: https://github.com/itinero/routing/issues/105
-- Elevation profiles: Output height profiles of calculated routes.
 - Elevation-aware routing: Routing that takes into account elevation. Think avoiding steep hills for bicycles.
 - No-go areas or maximum speeds based on areas: https://github.com/itinero/routing/issues/19
 - Alternative routes.
