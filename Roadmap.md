@@ -67,6 +67,8 @@ This contains some ideas on some non-breaking extensions on top of v1.0.
 
 A collection of general ideas that may or may not end up on the final roadmap.
 
+https://github.com/AArnott/PdbGit/blob/master/README.md
+
 #### Add a more efficient data structure to represent restrictions
 
 #### Add extension method to turn a routerpoint into GeoJSON
