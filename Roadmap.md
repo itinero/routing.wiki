@@ -41,6 +41,7 @@ This contains some ideas on some non-breaking extensions on top of v1.0.
 - Figure out how to improve island detection, also including restrictions.
   - Also included edge-based routing and U-turn prevention: http://geojson.io/#id=gist:anonymous/89cf914f12693460bcb117599dc7593f&map=19/50.15657/6.05205
   - Goal is to get, once resolved 100% success rate from routing.
+  - The only way to do this, to get a final solution, is to invalidate edges, in a given direction.
 - Fix issue with float's not being good enough: https://github.com/itinero/routing/issues/120
 - Move to netstandard2.0 *only*.
 - Move to .NET core for the functional test project: development should be possible on any platform.
