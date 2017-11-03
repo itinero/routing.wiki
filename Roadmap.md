@@ -28,8 +28,9 @@ This contains some ideas on some non-breaking extensions on top of v1.0.
 
 ## Version 1.4
 
+*The version is available as a prerelease with the following on the agenda/done:*
+
 - [ ] Add extension method to directly load data from overpass by polygon.
-- [ ] Use the meta-data on vertices to paste networks back together by keeping node id's.
 - [x] Improve the island detection by using boolean arrays.
 - [ ] Elevation profiles: Output height profiles of calculated routes.
 
@@ -44,6 +45,7 @@ This contains some ideas on some non-breaking extensions on top of v1.0.
   - The only way to do this, to get a final solution, is to invalidate edges, in a given direction.
 - Fix issue with float's not being good enough: https://github.com/itinero/routing/issues/120
 - Move to netstandard2.0 *only*.
+- Use the meta-data on vertices to paste networks back together by keeping node id's.
 - Move to .NET core for the functional test project: development should be possible on any platform.
 - [PLANNED](https://github.com/itinero/routing/tree/features/constraints): Constrained routing: Routing with constraints like weight limits or vehicle size (width and height).
 - [PLANNED] Destination-only access: Handle access constraints where there is destination only access, also when using contracted graphs.
